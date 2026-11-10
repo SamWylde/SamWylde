@@ -20,6 +20,7 @@ All four run on Next.js, React, TypeScript, Postgres (Supabase) and Vercel.
 ### Open source
 
 - Reported a Next.js router bug where a same-page hash link doubles the hash ([vercel/next.js#101168](https://github.com/vercel/next.js/issues/101168)), with a minimal repro and a fix. The Next.js team's fix for it is in review in [#96737](https://github.com/vercel/next.js/pull/96737).
+- Reported a Windows bug in Sentry's Next.js and SvelteKit SDKs where a terminal window opens when the dev server stops ([getsentry/sentry-javascript#26220](https://github.com/getsentry/sentry-javascript/issues/26220)), with a repro and the cause. Sentry fixed it within a day in [#26223](https://github.com/getsentry/sentry-javascript/pull/26223).
 - Added a dataset to [awesome-public-datasets](https://github.com/awesomedata/apd-core/pull/904).
 
 ### Also
