@@ -36,7 +36,7 @@ All six run on Next.js, React, TypeScript, Postgres (Supabase) and Vercel. Produ
 ### Credentials and background
 
 - DHS Trusted Tester for Web on Windows v5.1.3 (`TT-2712-10126`, Section 508 and WCAG) and [HackerRank SQL (Advanced)](https://www.hackerrank.com/certificates/fc54acd9144d).
-- [43 verified badges on Credly](https://www.credly.com/users/thomas-darby.6db7886d) across Intuit, AWS exam-lab microcredentials and training badges, Google Cloud skill badges, MongoDB, the Linux Foundation, Make and IBM SkillsBuild.
+- [44 verified badges on Credly](https://www.credly.com/users/thomas-darby.6db7886d) across Intuit, AWS exam-lab microcredentials and training badges, Google Cloud skill badges, MongoDB, the Linux Foundation, Make and IBM SkillsBuild.
 - Intuit Certifications (QuickBooks Levels 1 and 2, Bookkeeping and Enterprise Suite), Xero Certifications (Associate Level 1, Professional Level 2 and Specialist Level 3) and the Xero Migration Specialist badge, [Oracle Fusion Cloud Applications ERP Process Essentials Certified](https://catalog-education.oracle.com/pls/certview/sharebadge?id=F73C4100E5DB6080B9CD29B637BC4A53AF2461125AE4E29AF0B669B3CCDD42DD), [Procore Certification: Project Manager (Financial Management)](https://verify.skilljar.com/c/bcjbhuwbj4xr), the n8n Foundations Pathway badge and Zapier Silver Solution Partner.
 - Native English and Dutch, fluent German and French (translating since 2013), and a registered Pennsylvania home-improvement contractor (`PA199962`).
 
