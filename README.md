@@ -24,6 +24,7 @@ All six run on Next.js, React, TypeScript, Postgres (Supabase) and Vercel. Produ
 
 ### Open source
 
+- Added and updated Dutch (`nl-NL`) translations for MUI X Data Grid ([mui/mui-x#24694](https://github.com/mui/mui-x/pull/24694)), Charts ([mui/mui-x#24695](https://github.com/mui/mui-x/pull/24695)) and Scheduler ([mui/mui-x#24696](https://github.com/mui/mui-x/pull/24696)) (merged December 2026).
 - Fixed `build`, `test:coverage` and `start:http` npm scripts on Windows in [karanb192/reddit-mcp-buddy#94](https://github.com/karanb192/reddit-mcp-buddy/pull/94) (merged November 2026).
 - Reported a Windows bug in Sentry's Next.js and SvelteKit SDKs where `withSentryConfig` opened a terminal window when `next dev` stopped ([getsentry/sentry-javascript#26220](https://github.com/getsentry/sentry-javascript/issues/26220)), with a repro and root cause. Sentry fixed it in [#26223](https://github.com/getsentry/sentry-javascript/pull/26223) and shipped the fix in `v11.12.0`.
 - Reported a Next.js App Router bug where a same-page hash link doubled the hash ([vercel/next.js#101168](https://github.com/vercel/next.js/issues/101168)), with a minimal repro ([SamWylde/next-hash-doubling-repro](https://github.com/SamWylde/next-hash-doubling-repro)), and tested edge cases against the Next.js team's fix in [#96737](https://github.com/vercel/next.js/pull/96737), which merged in December 2026.
